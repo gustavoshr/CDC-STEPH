@@ -1,5 +1,7 @@
 package main
 
+// Pacotes são um conjunto de funcões de um pacote especifico.
+
 import (
 	"fmt"
 	"strings"
@@ -11,4 +13,3 @@ func main() {
 	// strins.Split
 	fmt.Println(strings.Split("Gustavooo", ""))
 }
-

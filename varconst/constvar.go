@@ -35,5 +35,5 @@ func main() {
 
 	//Constantes
 	const idadeGustavo = true
-	fmt.Println()
+	fmt.Println(idadeGustavo)
 }
